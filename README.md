@@ -11,7 +11,6 @@ A clean, responsive unit conversion app developed natively for iOS using **Swift
 
 ## 📱 Screenshots
 
-> *Add your app screenshots by placing image files in a `screenshots/` directory or uploading them directly to your repository.*
 
 | Category Selection | Conversion Screen | Unit Picker |
 | :---: | :---: | :---: |
